@@ -50,6 +50,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0645-set-mismatch](https://github.com/prekshadixit/leetcode.prek/tree/master/0645-set-mismatch) |
 | [0704-binary-search](https://github.com/prekshadixit/leetcode.prek/tree/master/0704-binary-search) |
 | [1000-minimum-cost-to-merge-stones](https://github.com/prekshadixit/leetcode.prek/tree/master/1000-minimum-cost-to-merge-stones) |
+| [1480-running-sum-of-1d-array](https://github.com/prekshadixit/leetcode.prek/tree/master/1480-running-sum-of-1d-array) |
 | [1979-find-greatest-common-divisor-of-array](https://github.com/prekshadixit/leetcode.prek/tree/master/1979-find-greatest-common-divisor-of-array) |
 | [2149-rearrange-array-elements-by-sign](https://github.com/prekshadixit/leetcode.prek/tree/master/2149-rearrange-array-elements-by-sign) |
 ## Number Theory
@@ -169,6 +170,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0525-contiguous-array](https://github.com/prekshadixit/leetcode.prek/tree/master/0525-contiguous-array) |
 | [0560-subarray-sum-equals-k](https://github.com/prekshadixit/leetcode.prek/tree/master/0560-subarray-sum-equals-k) |
 | [1000-minimum-cost-to-merge-stones](https://github.com/prekshadixit/leetcode.prek/tree/master/1000-minimum-cost-to-merge-stones) |
+| [1480-running-sum-of-1d-array](https://github.com/prekshadixit/leetcode.prek/tree/master/1480-running-sum-of-1d-array) |
 ## Divide and Conquer
 |  |
 | ------- |
