@@ -8,6 +8,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0048-rotate-image](https://github.com/prekshadixit/leetcode.prek/tree/master/0048-rotate-image) |
 | [0050-powx-n](https://github.com/prekshadixit/leetcode.prek/tree/master/0050-powx-n) |
 | [0066-plus-one](https://github.com/prekshadixit/leetcode.prek/tree/master/0066-plus-one) |
+| [0096-unique-binary-search-trees](https://github.com/prekshadixit/leetcode.prek/tree/master/0096-unique-binary-search-trees) |
 | [0172-factorial-trailing-zeroes](https://github.com/prekshadixit/leetcode.prek/tree/master/0172-factorial-trailing-zeroes) |
 | [0189-rotate-array](https://github.com/prekshadixit/leetcode.prek/tree/master/0189-rotate-array) |
 | [0202-happy-number](https://github.com/prekshadixit/leetcode.prek/tree/master/0202-happy-number) |
@@ -128,6 +129,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0053-maximum-subarray](https://github.com/prekshadixit/leetcode.prek/tree/master/0053-maximum-subarray) |
+| [0096-unique-binary-search-trees](https://github.com/prekshadixit/leetcode.prek/tree/master/0096-unique-binary-search-trees) |
 | [0118-pascals-triangle](https://github.com/prekshadixit/leetcode.prek/tree/master/0118-pascals-triangle) |
 | [0121-best-time-to-buy-and-sell-stock](https://github.com/prekshadixit/leetcode.prek/tree/master/0121-best-time-to-buy-and-sell-stock) |
 | [0509-fibonacci-number](https://github.com/prekshadixit/leetcode.prek/tree/master/0509-fibonacci-number) |
@@ -208,4 +210,16 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0048-rotate-image](https://github.com/prekshadixit/leetcode.prek/tree/master/0048-rotate-image) |
 | [0054-spiral-matrix](https://github.com/prekshadixit/leetcode.prek/tree/master/0054-spiral-matrix) |
 | [0073-set-matrix-zeroes](https://github.com/prekshadixit/leetcode.prek/tree/master/0073-set-matrix-zeroes) |
+## Tree
+|  |
+| ------- |
+| [0096-unique-binary-search-trees](https://github.com/prekshadixit/leetcode.prek/tree/master/0096-unique-binary-search-trees) |
+## Binary Search Tree
+|  |
+| ------- |
+| [0096-unique-binary-search-trees](https://github.com/prekshadixit/leetcode.prek/tree/master/0096-unique-binary-search-trees) |
+## Binary Tree
+|  |
+| ------- |
+| [0096-unique-binary-search-trees](https://github.com/prekshadixit/leetcode.prek/tree/master/0096-unique-binary-search-trees) |
 <!---LeetCode Topics End-->
