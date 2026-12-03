@@ -50,6 +50,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0560-subarray-sum-equals-k](https://github.com/prekshadixit/leetcode.prek/tree/master/0560-subarray-sum-equals-k) |
 | [0645-set-mismatch](https://github.com/prekshadixit/leetcode.prek/tree/master/0645-set-mismatch) |
 | [0704-binary-search](https://github.com/prekshadixit/leetcode.prek/tree/master/0704-binary-search) |
+| [0724-find-pivot-index](https://github.com/prekshadixit/leetcode.prek/tree/master/0724-find-pivot-index) |
 | [1000-minimum-cost-to-merge-stones](https://github.com/prekshadixit/leetcode.prek/tree/master/1000-minimum-cost-to-merge-stones) |
 | [1480-running-sum-of-1d-array](https://github.com/prekshadixit/leetcode.prek/tree/master/1480-running-sum-of-1d-array) |
 | [1979-find-greatest-common-divisor-of-array](https://github.com/prekshadixit/leetcode.prek/tree/master/1979-find-greatest-common-divisor-of-array) |
@@ -171,6 +172,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0525-contiguous-array](https://github.com/prekshadixit/leetcode.prek/tree/master/0525-contiguous-array) |
 | [0560-subarray-sum-equals-k](https://github.com/prekshadixit/leetcode.prek/tree/master/0560-subarray-sum-equals-k) |
+| [0724-find-pivot-index](https://github.com/prekshadixit/leetcode.prek/tree/master/0724-find-pivot-index) |
 | [1000-minimum-cost-to-merge-stones](https://github.com/prekshadixit/leetcode.prek/tree/master/1000-minimum-cost-to-merge-stones) |
 | [1480-running-sum-of-1d-array](https://github.com/prekshadixit/leetcode.prek/tree/master/1480-running-sum-of-1d-array) |
 ## Divide and Conquer
