@@ -43,6 +43,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0204-count-primes](https://github.com/prekshadixit/leetcode.prek/tree/master/0204-count-primes) |
 | [0268-missing-number](https://github.com/prekshadixit/leetcode.prek/tree/master/0268-missing-number) |
 | [0283-move-zeroes](https://github.com/prekshadixit/leetcode.prek/tree/master/0283-move-zeroes) |
+| [0303-range-sum-query-immutable](https://github.com/prekshadixit/leetcode.prek/tree/master/0303-range-sum-query-immutable) |
 | [0349-intersection-of-two-arrays](https://github.com/prekshadixit/leetcode.prek/tree/master/0349-intersection-of-two-arrays) |
 | [0414-third-maximum-number](https://github.com/prekshadixit/leetcode.prek/tree/master/0414-third-maximum-number) |
 | [0485-max-consecutive-ones](https://github.com/prekshadixit/leetcode.prek/tree/master/0485-max-consecutive-ones) |
@@ -170,6 +171,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Prefix Sum
 |  |
 | ------- |
+| [0303-range-sum-query-immutable](https://github.com/prekshadixit/leetcode.prek/tree/master/0303-range-sum-query-immutable) |
 | [0525-contiguous-array](https://github.com/prekshadixit/leetcode.prek/tree/master/0525-contiguous-array) |
 | [0560-subarray-sum-equals-k](https://github.com/prekshadixit/leetcode.prek/tree/master/0560-subarray-sum-equals-k) |
 | [0724-find-pivot-index](https://github.com/prekshadixit/leetcode.prek/tree/master/0724-find-pivot-index) |
@@ -224,4 +226,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0096-unique-binary-search-trees](https://github.com/prekshadixit/leetcode.prek/tree/master/0096-unique-binary-search-trees) |
+## Design
+|  |
+| ------- |
+| [0303-range-sum-query-immutable](https://github.com/prekshadixit/leetcode.prek/tree/master/0303-range-sum-query-immutable) |
 <!---LeetCode Topics End-->
