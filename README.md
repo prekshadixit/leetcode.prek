@@ -41,6 +41,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0169-majority-element](https://github.com/prekshadixit/leetcode.prek/tree/master/0169-majority-element) |
 | [0189-rotate-array](https://github.com/prekshadixit/leetcode.prek/tree/master/0189-rotate-array) |
 | [0204-count-primes](https://github.com/prekshadixit/leetcode.prek/tree/master/0204-count-primes) |
+| [0238-product-of-array-except-self](https://github.com/prekshadixit/leetcode.prek/tree/master/0238-product-of-array-except-self) |
 | [0268-missing-number](https://github.com/prekshadixit/leetcode.prek/tree/master/0268-missing-number) |
 | [0283-move-zeroes](https://github.com/prekshadixit/leetcode.prek/tree/master/0283-move-zeroes) |
 | [0303-range-sum-query-immutable](https://github.com/prekshadixit/leetcode.prek/tree/master/0303-range-sum-query-immutable) |
@@ -171,6 +172,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Prefix Sum
 |  |
 | ------- |
+| [0238-product-of-array-except-self](https://github.com/prekshadixit/leetcode.prek/tree/master/0238-product-of-array-except-self) |
 | [0303-range-sum-query-immutable](https://github.com/prekshadixit/leetcode.prek/tree/master/0303-range-sum-query-immutable) |
 | [0525-contiguous-array](https://github.com/prekshadixit/leetcode.prek/tree/master/0525-contiguous-array) |
 | [0560-subarray-sum-equals-k](https://github.com/prekshadixit/leetcode.prek/tree/master/0560-subarray-sum-equals-k) |
