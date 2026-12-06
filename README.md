@@ -96,6 +96,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0001-two-sum](https://github.com/prekshadixit/leetcode.prek/tree/master/0001-two-sum) |
+| [0003-longest-substring-without-repeating-characters](https://github.com/prekshadixit/leetcode.prek/tree/master/0003-longest-substring-without-repeating-characters) |
 | [0041-first-missing-positive](https://github.com/prekshadixit/leetcode.prek/tree/master/0041-first-missing-positive) |
 | [0073-set-matrix-zeroes](https://github.com/prekshadixit/leetcode.prek/tree/master/0073-set-matrix-zeroes) |
 | [0128-longest-consecutive-sequence](https://github.com/prekshadixit/leetcode.prek/tree/master/0128-longest-consecutive-sequence) |
@@ -126,6 +127,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## String
 |  |
 | ------- |
+| [0003-longest-substring-without-repeating-characters](https://github.com/prekshadixit/leetcode.prek/tree/master/0003-longest-substring-without-repeating-characters) |
 | [0065-valid-number](https://github.com/prekshadixit/leetcode.prek/tree/master/0065-valid-number) |
 | [0125-valid-palindrome](https://github.com/prekshadixit/leetcode.prek/tree/master/0125-valid-palindrome) |
 ## Dynamic Programming
@@ -232,4 +234,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0303-range-sum-query-immutable](https://github.com/prekshadixit/leetcode.prek/tree/master/0303-range-sum-query-immutable) |
+## Sliding Window
+|  |
+| ------- |
+| [0003-longest-substring-without-repeating-characters](https://github.com/prekshadixit/leetcode.prek/tree/master/0003-longest-substring-without-repeating-characters) |
 <!---LeetCode Topics End-->
