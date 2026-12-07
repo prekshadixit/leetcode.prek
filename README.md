@@ -26,6 +26,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0031-next-permutation](https://github.com/prekshadixit/leetcode.prek/tree/master/0031-next-permutation) |
 | [0041-first-missing-positive](https://github.com/prekshadixit/leetcode.prek/tree/master/0041-first-missing-positive) |
 | [0048-rotate-image](https://github.com/prekshadixit/leetcode.prek/tree/master/0048-rotate-image) |
+| [0051-n-queens](https://github.com/prekshadixit/leetcode.prek/tree/master/0051-n-queens) |
 | [0053-maximum-subarray](https://github.com/prekshadixit/leetcode.prek/tree/master/0053-maximum-subarray) |
 | [0054-spiral-matrix](https://github.com/prekshadixit/leetcode.prek/tree/master/0054-spiral-matrix) |
 | [0056-merge-intervals](https://github.com/prekshadixit/leetcode.prek/tree/master/0056-merge-intervals) |
@@ -154,6 +155,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Backtracking
 |  |
 | ------- |
+| [0051-n-queens](https://github.com/prekshadixit/leetcode.prek/tree/master/0051-n-queens) |
 | [0078-subsets](https://github.com/prekshadixit/leetcode.prek/tree/master/0078-subsets) |
 ## Bit Manipulation
 |  |
@@ -241,4 +243,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0003-longest-substring-without-repeating-characters](https://github.com/prekshadixit/leetcode.prek/tree/master/0003-longest-substring-without-repeating-characters) |
+## Algorithm X
+|  |
+| ------- |
+| [0051-n-queens](https://github.com/prekshadixit/leetcode.prek/tree/master/0051-n-queens) |
 <!---LeetCode Topics End-->
