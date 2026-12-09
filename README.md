@@ -91,6 +91,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Recursion
 |  |
 | ------- |
+| [0044-wildcard-matching](https://github.com/prekshadixit/leetcode.prek/tree/master/0044-wildcard-matching) |
 | [0050-powx-n](https://github.com/prekshadixit/leetcode.prek/tree/master/0050-powx-n) |
 | [0509-fibonacci-number](https://github.com/prekshadixit/leetcode.prek/tree/master/0509-fibonacci-number) |
 | [1922-count-good-numbers](https://github.com/prekshadixit/leetcode.prek/tree/master/1922-count-good-numbers) |
@@ -131,11 +132,13 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0003-longest-substring-without-repeating-characters](https://github.com/prekshadixit/leetcode.prek/tree/master/0003-longest-substring-without-repeating-characters) |
+| [0044-wildcard-matching](https://github.com/prekshadixit/leetcode.prek/tree/master/0044-wildcard-matching) |
 | [0065-valid-number](https://github.com/prekshadixit/leetcode.prek/tree/master/0065-valid-number) |
 | [0125-valid-palindrome](https://github.com/prekshadixit/leetcode.prek/tree/master/0125-valid-palindrome) |
 ## Dynamic Programming
 |  |
 | ------- |
+| [0044-wildcard-matching](https://github.com/prekshadixit/leetcode.prek/tree/master/0044-wildcard-matching) |
 | [0053-maximum-subarray](https://github.com/prekshadixit/leetcode.prek/tree/master/0053-maximum-subarray) |
 | [0096-unique-binary-search-trees](https://github.com/prekshadixit/leetcode.prek/tree/master/0096-unique-binary-search-trees) |
 | [0118-pascals-triangle](https://github.com/prekshadixit/leetcode.prek/tree/master/0118-pascals-triangle) |
@@ -247,4 +250,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0051-n-queens](https://github.com/prekshadixit/leetcode.prek/tree/master/0051-n-queens) |
+## Greedy
+|  |
+| ------- |
+| [0044-wildcard-matching](https://github.com/prekshadixit/leetcode.prek/tree/master/0044-wildcard-matching) |
 <!---LeetCode Topics End-->
